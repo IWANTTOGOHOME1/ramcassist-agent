@@ -1,0 +1,5 @@
+{
+    "rcon_host": "localhost",
+    "rcon_port": 25575,
+    "rcon_password": "RCON비밀번호"
+}

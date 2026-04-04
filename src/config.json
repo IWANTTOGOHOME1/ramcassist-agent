@@ -1,0 +1,6 @@
+{
+    "mainserverhost" : "assist.redarmy.kro.kr",
+    "mainserverport" : 3304,
+    "save_delay" : 600,
+    "save_comment" : "tellraw @a {\"text\":\"게임을 저장하는 중입니다\", \"color\":\"yellow\"}"
+}
