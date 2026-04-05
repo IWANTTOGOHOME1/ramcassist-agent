@@ -1,5 +1,11 @@
 # RAMCAssist Agent
 
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-black?logo=github)](https://github.com/IWANTTOGOHOME1/ramcassist-agent)
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
+![Version](https://img.shields.io/badge/version-v0.1.0-green)
+![License](https://img.shields.io/badge/license-MIT-green)
+[![Download](https://img.shields.io/badge/Download-Latest-green)](https://github.com/IWANTTOGOHOME1/ramcassist-agent/archive/refs/heads/main.zip)
+
 ### 소개
 RAMCAssist는 레드아미 마인크래프트 서버 운영의 편의를 위해 제작된 툴입니다.   
 별도의 포트포워딩이 필요하지 않으며 어떤 환경에서도 사용할수 있습니다.
@@ -8,11 +14,28 @@ RAMCAssist는 레드아미 마인크래프트 서버 운영의 편의를 위해 
 - 마인크래프트 서버 자동저장
 - 전용 GUI로 외부에서 명령어 입력, 로그 감시 등 서버 관리 가능 (RAMCAssist Hub와 연동해야 가능)
 
-### 설치 및 설정
-RAMCAssist를 사용하기 위해서는 **config.json**및 **rcon.json**에 기본 설정을 입력해야 합니다.   
+### 설치
+
+#### GitHub에서 ZIP파일 받기
+1. GitHub [ramcassist-agent 레포지토리][ramcassist-agent-repo]로 이동합니다.
+2. 'Code' 를 클릭하고 'Local'메뉴의 Download ZIP을 클릭하여 다운로드 합니다.
+
+또는 [이 링크][download-zip]를 클릭하세요.
+
+#### Python 패키지 다운로드
+**RAMCAssist Agent를 실행하기 위해서 반드시 mcrcon이 필요합니다.**  
+[이 링크][mcrcon-website]를 클릭해 지시에 따라 다운로드 하거나 Python이 설치된 환경에서 아래 명령어를 입력하세요.
+```bash
+pip install mcrcon
+```
+Python을 설치하는 과정 중에 pip를 설치하지 않은 경우 설치가 되지 않을수 있습니다.
 
 #### **파일 위치**
-마인크래프트 서버 버킷 폴더에 **ramcassist-agent**폴더를 넣으세요.
+마인크래프트 서버 버킷 폴더에 **ramcassist-agent**폴더를 넣으세요.  
+**참고: 폴더의 이름이 반드시 ramcassist-agent가 아니여도 됩니다.  임의로 폴더의 이름을 변경해도 됩니다.**
+
+### 설정
+RAMCAssist의 기본 설정입니다.
 
 #### **config.json**
 
@@ -32,7 +55,11 @@ RAMCAssist를 사용하기 위해서는 **config.json**및 **rcon.json**에 기�
 
 ### 사용법
 **ramcassist-agent**의 **src**폴더에서 **ramcassist-agent.py**를 실행하거나  
-**ramcassist-agent** 디렉토리에서 <pre><code>python ramcassist-agent.py</pre></code>을 실행하세요.
+**ramcassist-agent** 디렉토리에서
+```bash
+python ramcassist-agent.py
+```
+을 실행하세요.
 
 ### License
 
@@ -41,3 +68,9 @@ This project is licensed under the MIT License.
 You are free to use, modify, and distribute this software with proper attribution.
 
 See the LICENSE file for more details.
+
+[ramcassist-agent-repo]: https://github.com/IWANTTOGOHOME1/ramcassist-agent "ramcassist-agent"
+
+[download-zip]: https://github.com/IWANTTOGOHOME1/ramcassist-agent/archive/refs/heads/main.zip "Download ZIP"
+
+[mcrcon-website]: https://pypi.org/project/mcrcon/ "mcrcon"
