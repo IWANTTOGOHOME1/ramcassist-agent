@@ -1,14 +1,18 @@
-# Redarmy Minecraft Server Assistant   
+# RAMCAssist Agent
 
 ### 소개
-RAMCASSIST는 레드아미 마인크래프트 서버 운영의 편의를 위해 제작된 툴입니다.   
+RAMCAssist는 레드아미 마인크래프트 서버 운영의 편의를 위해 제작된 툴입니다.   
 별도의 포트포워딩이 필요하지 않으며 어떤 환경에서도 사용할수 있습니다.
 
-### 기본 설정
-RAMCASSIST를 사용하기 위해서는 **config.json**및 **rcon.json**에 기본 설정을 입력해야 합니다.   
+### 기능
+- 마인크래프트 서버 자동저장
+- 전용 GUI로 외부에서 명령어 입력, 로그 감시 등 서버 관리 가능 (RAMCAssist Hub와 연동해야 가능)
+
+### 설치 및 설정
+RAMCAssist를 사용하기 위해서는 **config.json**및 **rcon.json**에 기본 설정을 입력해야 합니다.   
 
 #### **파일 위치**
-마인크래프트 서버 버킷 폴더에 **ramcassist**폴더를 넣으세요.
+마인크래프트 서버 버킷 폴더에 **ramcassist-agent**폴더를 넣으세요.
 
 #### **config.json**
 
@@ -27,7 +31,8 @@ RAMCASSIST를 사용하기 위해서는 **config.json**및 **rcon.json**에 기�
 서버 버킷의 **server.properties**파일의 **rcon.password**의 값을 입력하세요.
 
 ### 사용법
-**ramcassist/src**의 **ramcassist.py**를 실행하세요.
+**ramcassist-agent**의 **src**폴더에서 **ramcassist-agent.py**를 실행하거나  
+**ramcassist-agent** 디렉토리에서 <pre><code>python ramcassist-agent.py</pre></code>을 실행하세요.
 
 ### License
 

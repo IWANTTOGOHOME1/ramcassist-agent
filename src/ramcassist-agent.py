@@ -1,4 +1,5 @@
-# Redarmy Minecraft Server Assistant
+# RAMCAssist Agent
+# by Python
 
 import json
 from mcrcon import MCRcon
@@ -223,7 +224,7 @@ if __name__ == "__main__":
     for l in LOGO:
         print(l)
         time.sleep(0.1)
-    print("Redarmy Minecraft Server Assistant")
+    print("RAMCAssist Agent")
     time.sleep(1)
 
     autosaving = threading.Thread(target=autosave)
